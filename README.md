@@ -37,7 +37,7 @@ Linux releases are a possibility in the future. For now, development is focused 
 |----------|----------|-----|
 | **Windows x64** | [Anachronic-x64.7z](../../releases) | Run installer → launch Anachronic |
 
-For a per-user Windows installation, download `Anachronic-Setup.exe` and `SHA256SUMS.txt` from the same release. Compare the installer hash using `Get-FileHash -Algorithm SHA256 .\Anachronic-Setup.exe` before running it. Choose a dedicated folder.
+For a per-user Windows installation, download `Anachronic-Setup.exe` and `SHA256SUMS.txt` from the same release.
 
 **Updating from VODKA** preserves your saves, settings, mods and shader cache.
 
